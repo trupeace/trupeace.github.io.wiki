@@ -19,7 +19,7 @@
     + MIPS에서 IO space및 shared system memory 접근을 위하여 0x8로 시작하는 아래 주소 사용
     + system memory(bootmem_alloc,cvmx_shared): 0x8000_0000_xxxx_xxxx
     + CSR(PSM,HAB,...)및 SMEM: 0x8001_dxxx_xxxx_xxxx
-    + 위의 이유로 MIPS에서는 0x8xxx_xxxx_xxxx_xxxx인 주소에서 8은 단순 MIPS section을 의미하므로 job descriptor에서는 PA인 0x0xxx_xxxx_xxxx_xxxx으로 변경되어야 함.
+    + 위의 이유로 MIPS에서는 0x8xxx_xxxx_xxxx_xxxx인 주소에서 8은 단순 MIPS section을 의미하므로 device driver(예: bphy job descriptor)에서는 PA인 0x0xxx_xxxx_xxxx_xxxx으로 변경되어야 함.
 
 ## 2. MIPS memory map
   - VA(Virtual Address):  64b address
